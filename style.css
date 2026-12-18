@@ -1,0 +1,122 @@
+body {
+    background-image: url("background_img.png");
+    background-color: #70b558;
+    font-family: Tahoma, Verdana;
+    
+}
+
+.back {
+    width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.logo {
+    height: 458px;
+    width: 1140px;
+
+    background-image: url("logo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    position: relative;
+}
+
+.menu {
+    position: absolute;
+    width: 1000px;
+    height: 100px;
+    bottom: 15%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    column-gap: 10px;
+}
+
+.menu_button {
+    height: 73px;
+    width: 184px;
+    background-color: transparent;
+    border: 0;
+    background-image: url("btn.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    color: #5e3402;
+    font-size: 20px;
+    font-family: Tahoma, Verdana;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.menu_button:hover {
+    background-image: url("btn_hover.png");
+    cursor: pointer;
+    transform: scale(1.08);
+}
+
+.border_content {
+    background-color: #5e3402;
+    padding: 15px;
+    background-image: url("border.png");
+    background-repeat: repeat;
+    border-radius: 23px;
+    border: 7px solid #39230a;
+
+
+}
+
+.content {
+    width: 1000px;
+    background-color: #ebcb98;
+    background-image: url("background_board.png");
+    border-radius: 15px;
+    border: 1px solid #5e3402;
+    padding-bottom: 30px;
+}
+
+.title {
+    background-image: url("btn3.png");
+    height: 81px;
+    margin: 20px;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+#title1 {
+    background-size: cover;
+    width: 207px;
+}
+
+#title2 {
+    width: 300px;
+    background-size: 100% 100%;
+}
+
+#title1 p {
+    font-size: 23px;
+    font-weight: bold;
+    color: #5e3402;
+    margin-left: 30px;
+}
+
+#title2 p {
+    font-size: 23px;
+    font-weight: bold;
+    color: #5e3402;
+    margin-left: 35px;
+}

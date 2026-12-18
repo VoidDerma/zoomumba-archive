@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="events/style_events.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                        <div>
+                            <div class="title" id="title2">
+                                <p id="anchor_design">Game Designs</p>
+                            </div>
+                            <div class="game_design">
+                                <h2>Themes:</h2>
+                                <div class="design_board">
+                                    <a href="events/design_original.html"><div class="design_button"><p>Original</p></div></a>
+                                    <a href="events/design_winter.html"><div class="design_button"><p>Winter</p></div></a>
+                                    <a href="events/design_flower.html"><div class="design_button"><p>Flower</p></div></a>
+                                </div>
+                                <h2>Events:</h2>
+                                <div class="design_board">
+                                    <a href="events/design_halloween.html"><div class="design_button"><p>Halloween</p></div></a>
+                                    <a href="events/design_christmas.html"><div class="design_button"><p>Christmas</p></div></a>
+                                    <a href="events/design_valentine.html"><div class="design_button"><p>Valentine's Day</p></div></a>
+                                    <a href="events/design_easter.html"><div class="design_button"><p>Easter</p></div></a>
+                                    <a href="events/design_birthday.html"><div class="design_button"><p>Birthday</p></div></a>
+                                </div>
+                                <h2>Special Events:</h2>
+                                <div class="design_board">
+                                    <a href="events/design_brazil.html"><div class="design_button"><p>Brazilian WT</p></div></a>
+                                    <a href="events/design_egypt.html"><div class="design_button"><p>Egyptian WT</p></div></a>
+                                    <a href="events/design_oktoberfest.html"><div class="design_button"><p>Oktoberfest</p></div></a>
+                                    <a href="events/design_ocean.html"><div class="design_button"><p>Ocean World</p></div></a>
+                                    <a href="events/design_construction.html"><div class="design_button"><p>Construction</p></div></a>
+                                </div>
+                            </div>
+                            <div class="title" id="title1">
+                                <p id="anchor_events">Events</p>
+                            </div>
+                            <div class="events">
+                                <div>
+                                    <h3>Main Events:</h3>
+                                    <a href="events/halloween.html">Halloween Event</a>
+                                    <a href="events/christmas.html">Christmas Event</a>
+                                    <a href="events/valentine.html">Valentine's Day Event</a>
+                                    <a href="events/easter.html">Easter Event</a>
+                                    <a href="events/birthday.html">Birthday Event</a>
+                                </div>
+                                <div>
+                                    <h3>World Tours:</h3>
+                                    <a href="events/australia.html">Australian World Tour</a>
+                                    <a href="events/india.html">Indian World Tour</a>
+                                    <a href="events/france.html">French World Tour</a>
+                                    <a href="events/hungary.html">Hungarian World Tour</a>
+                                    <a href="events/usa.html">USA World Tour</a>
+                                    <a href="events/egypt.html">Egyptian World Tour</a>
+                                    <a href="events/brazil.html">Brazilian World Tour</a>
+                                    <a href="events/asia.html">Asian World Tour</a>
+                                </div>
+                                <div>
+                                    <h3>Other Events:</h3>                              
+                                    <a href="events/frog.html">Frog Event</a>
+                                    <a href="events/monkey.html">Monkey Event</a>
+                                    <a href="events/mount.html">Mount Plushmore</a>
+                                    <a href="events/mother.html">Mother's Day</a>
+                                    <p>Oktoberfest</p>
+                                    <p>Ocean World</p>
+                                    <p>Construction</p>
+                                </div>
+                            </div>
+                            <div class="title" id="title1">
+                                <p>Timeline</p>
+                            </div>
+                            <div class="timeline">
+                                <table id="events_list" class="event_table">
+                                    <thead>
+                                        <tr>
+                                            <th>year</th>
+                                            <th>date</th>
+                                            <th>name</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>2010</td>
+                                            <td>2010-10-28</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2010</td>
+                                            <td>2010-12-20</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-02-11</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-04-21</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-05-07</td>
+                                            <td>Mother&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-08-17</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-10-25</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2011</td>
+                                            <td>2011-12-01</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-02-08</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-04-05</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-05-17</td>
+                                            <td>Frog Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-06-26</td>
+                                            <td>Australian World Tour</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-07-19</td>
+                                            <td>Indian World Tour</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-08-17</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-10-01</td>
+                                            <td>Oktoberfest Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-10-31</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2012</td>
+                                            <td>2012-12-18</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-02-14</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-03-31</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-07-11</td>
+                                            <td>French Word Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-08-15</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-09-11</td>
+                                            <td>Hungarian Word Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-10-31</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-11-21</td>
+                                            <td>USA World Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2013</td>
+                                            <td>2013-12-19</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-01-23</td>
+                                            <td>Egyptian Word Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-02-13</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-04-10</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-06-23</td>
+                                            <td>Brazilian World Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-08-09</td>
+                                            <td>Construction</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-08-19</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-10-31</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2014</td>
+                                            <td>2014-12-24</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-02-14</td>
+                                            <td>Valentine's Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-03-08</td>
+                                            <td>International Women's Day</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-04-02</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-07-01</td>
+                                            <td>Asian World Tour</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-09-19</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-10-31</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2015</td>
+                                            <td>2015-12-09</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2016</td>
+                                            <td>2016-02-14</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2016</td>
+                                            <td>2016-03-27</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2016</td>
+                                            <td>-</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2016</td>
+                                            <td>-</td>
+                                            <td>Monkey Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2016</td>
+                                            <td>2016-10-31</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2017</td>
+                                            <td>2017-04-17</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2017</td>
+                                            <td>2017-02-14</td>
+                                            <td>Bonuscode - Valentine</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2017</td>
+                                            <td>-</td>
+                                            <td>Mount Plushmore Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2018</td>
+                                            <td>2018-03-16</td>
+                                            <td>Monkey Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2018</td>
+                                            <td>2018-08-02</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2018</td>
+                                            <td>2018-08-23</td>
+                                            <td>Asian World Tour</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2018</td>
+                                            <td>2018-10-18</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2018</td>
+                                            <td>2018-11-30</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-01-30</td>
+                                            <td>Valentine&#39;s Day Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-03-22</td>
+                                            <td>Mount Plushmore Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-04-19</td>
+                                            <td>Easter Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-07-12</td>
+                                            <td>Brazilian World Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-08-03</td>
+                                            <td>Birthday Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-09-21</td>
+                                            <td>Hungarian Word Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-10-17</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-11-16</td>
+                                            <td>USA World Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2019</td>
+                                            <td>2019-12-01</td>
+                                            <td>Christmas Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2020</td>
+                                            <td>2020-03-19</td>
+                                            <td>Egyptian Word Tour Event</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2020</td>
+                                            <td>2020-05-29</td>
+                                            <td>Australian World Tour</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2020</td>
+                                            <td>2020-08-19</td>
+                                            <td>Bonuscode - Birthday</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2020</td>
+                                            <td>2020-10-24</td>
+                                            <td>Halloween Event</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <script>
+    $(document).ready(function(){
+      $('#events_list').DataTable({
+        paging: false,
+        info: false ,
+        language: {
+          url: "//cdn.datatables.net/plug-ins/1.13.6/i18n/hu.json"
+        }
+      });
+    });
+    </script>
+</body>
+</html>
