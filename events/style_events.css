@@ -1,0 +1,136 @@
+ .game_design {
+        margin: 0 auto;
+        width: 870px;
+    }
+
+    .game_design h2 {
+        margin: 2px 0;
+    }
+
+    .design_board {
+        margin: 0 auto;
+        display: inline-flex;
+        column-gap: 5px;
+    }
+
+    .design_board a {
+        margin: 0;
+        color: #5e3402;
+        font-weight: bold;
+    }
+
+    .design_button {
+        height: 70px;
+        width: 170px;
+        background-image: url("../btn4.png");
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        text-align: center;
+    }
+
+    .design_button:hover {
+        background-image: url("../btn4_hover.png");
+        cursor: pointer;
+        transform: scale(1.05);
+    }
+
+    .design_button p {
+        font-size: 17px;
+        margin: 0;
+        padding-top: 27px;
+    }
+
+    .timeline {
+        width: 50%;
+        margin: 0 auto;
+    }
+
+    .events p {
+        margin: 0;
+    }
+
+    table.event_table thead {
+    background-color: #71b757;
+    height: 30px;
+    }
+
+    table.event_table tbody  {
+    background-color: #e7f3e2;
+    }
+
+    table.event_table {
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    table.event_table th,
+    table.event_table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    }
+
+    .dataTables_wrapper .dataTables_filter {
+    text-align: right;
+    margin-bottom: 15px;
+    }
+
+    .table.event_table th, table.event_table td {
+        padding: 0;
+    }
+
+    table.dataTable>tbody>tr>th, table.dataTable>tbody>tr>td {
+        padding: 4px 10px;
+    }
+
+    .dataTables_wrapper .dataTables_filter input {
+        background-color: white !important;
+    }
+
+    table.event_table td:nth-child(1),
+    table.event_table th:nth-child(1) {
+    text-align: center;
+    }
+
+    table.event_table td:nth-child(2),
+    table.event_table th:nth-child(2) {
+        text-align: center;
+    }
+
+    .events {
+        width: 700px;
+        height: 580px;
+        margin: 0 auto;
+        background-image: url("board.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+
+        display: flex;
+        justify-content: center;
+        column-gap: 50px;
+    }
+
+    .events div {
+        padding-top: 50px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 15px;
+    }
+
+    .events h3 {
+        color: #5e3402;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    .events a {
+        color: black;
+    }
+
+    .events a:hover {
+        color:#71b757;
+        transform: scale(1.05);
+    }
+    
