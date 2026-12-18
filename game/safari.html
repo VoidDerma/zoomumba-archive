@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safari</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_game.css">
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title2" id="t1">
+                        <p>Safari</p>
+                    </div>
+                    <div class="safari_info0">
+                        <img id="safari_img1" src="safari/safari_img.png">
+                        <div>
+                            <img src="safari/Zoo-Safari.png">
+                            <p>The Safari is a mini-game which becomes available at <b>level 7</b>. Safari trips are offered for free, but once a player goes on a safari trip, it takes <b>24 hours</b> before another can be attempted. Alternatively, players can pay <b>10 ZD</b> to go on a safari any time. Safari trips cannot be accumulated. If a player waits more than 24 hours, they will still have only one trip at the ready. The start time of a safari is directly related to the start time of the previous one.</p>
+                            
+                        </div>
+                    </div>
+                    <div class="title" id="title1">
+                        <p>Location</p>
+                    </div>
+                    <div class="spot">
+                        <h2>Main Building:</h2>
+                        <div>
+                            <div>
+                                <img src="safari/safari_location0.png">
+                                <p>Before Unlocked</p>
+                            </div>
+                            <img id="saf_arrow" src="../for_arrow.png">
+                            <div>
+                                <img src="safari/safari_location1.png">
+                                <p>Main Zoo</p>
+                            </div>
+                            <div>
+                                <img src="safari/safari_location2.png">
+                                <p>Ocean World</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="spot">
+                        <h2>Management Center's parking lot:</h2>
+                        <div>
+                            <div>
+                                <img src="safari/safari_location3.png">
+                                <p>Before Unlocked</p>
+                            </div>
+                            <div>
+                                <img src="safari/safari_location4.png">
+                                <p>After Unlocked</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title" id="title2">
+                        <p>Former Location</p>
+                    </div>
+                    <div class="spot" id="spot_former">
+                        <h2>Main Zoo's parking lot</h2>
+                        <div>
+                            <div>
+                                <img src="safari/safari_location5.png">
+                            </div>
+                            <div>
+                                <img src="safari/safari_location6.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="title" id="title2">
+                        <p>Safari Truck</p>
+                    </div>
+                    <div class="truck">
+                        <img src="safari/Safari_Truck.png">
+                    </div>
+                    <div class="safari_infos">
+                        <h2>Infos:</h2>
+                        <div>
+                            <img src="safari/safari_hovertext.png">
+                            <p><u>Translation:</u></p>
+                            <p>From level 7. Start your safari for great prizes and new animals!</p>
+                            <img src="safari/safari_info1.jpg">
+                            <p><u>Translation:</u></p>
+                            <p>Welcome to your Zoo Safari! Win amazing rewards and even discover new animals!</p>
+                            <p>In the next step, choose the area where you want to start your safari.</p>
+                            <p>Off to the adventure!</p>
+                        </div>
+                    </div>
+                    <div class="title2" id="t1">
+                        <p>Safari Gameplay</p>
+                    </div>
+                    <div class="safari_game">
+                        <div class="safari_audio">
+                            <img src="../events/music.png" width="50px" height="50px">
+                            <audio controls loop>
+                               <source src="safari/safari.mp3" type="audio/mpeg">
+                                Your browser does not support the audio element.
+                           </audio>
+                        </div>
+                        <div class="safari_info3">
+                            <img src="safari/safari_info3.jpg">
+                            <div>
+                                <p><u>Translation:</u></p>
+                                <p>Choose the region</p>
+                                <p>In which region should the safari start? Select it here: Each region has 3 areas that will be unlocked for you depending on your level.</p>
+                            </div>
+                        </div>
+                        <h2>Map:</h2>
+                        <img id="safari_map" src="safari/safari_map.png">
+                        <h3>Hover text:</h3>
+                        <div class="safari_locked">
+                            <img src="safari/locked.png">
+                            <img src="safari/safari_info4.png">
+                        </div>
+                        <h2>Regions:</h2>
+                        <table id="regions_table">
+                            <thead>
+                                <tr>
+                                    <th><img src="../level.png"></th>
+                                    <th>Region</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>7</td>
+                                    <td><a href="safari/small_africa.html">Africa (Small)</a></td>
+                                    <td><img src="safari/reg_africa1.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>8</td>
+                                    <td><a href="safari/small_asia.html">Asia (Small)</a></td>
+                                    <td><img src="safari/reg_asia1.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>9</td>
+                                    <td><a href="safari/small_america.html">North America (Small)</a></td>
+                                    <td><img src="safari/reg_america1.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>12</td>
+                                    <td><a href="safari/medium_africa.html">Africa (Medium)</a></td>
+                                    <td><img src="safari/reg_africa2.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>13</td>
+                                    <td><a href="safari/medium_asia.html">Asia (Medium)</a></td>
+                                    <td><img src="safari/reg_asia2.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>14</td>
+                                    <td><a href="safari/medium_america.html">North America (Medium)</a></td>
+                                    <td><img src="safari/reg_america2.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>20</td>
+                                    <td><a href="safari/large_africa.html">Africa (Large)</a></td>
+                                    <td><img src="safari/reg_africa3.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>21</td>
+                                    <td><a href="safari/large_asia.html">Asia (Large)</a></td>
+                                    <td><img src="safari/reg_asia3.jpg"></td>
+                                </tr>
+                                <tr>
+                                    <td>22</td>
+                                    <td><a href="safari/large_america.html">North America (Large)</a></td>
+                                    <td><img src="safari/reg_america3.jpg"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="title" id="title1">
+                        <p>Game</p>
+                    </div>
+                    <div class="safari_game">
+                        <div class="safari_title">
+                            <h2>Boards:</h2>
+                        </div>
+                        <div class="safari_board0">
+                            <div>
+                                <img src="safari/safari_game0.png">
+                                <p>Africa and North America</p>
+                            </div>
+                            <div>
+                                <img src="safari/safari_game1.png">
+                                <p>Asia</p>
+                            </div>
+                        </div>
+                        <div class="safari_board1">
+                            <img src="safari/safari_game2.png">
+                            <p>(English)</p>
+                            <img src="safari/safari_game3.jpg">
+                            <p><u>Translation:</u></p>
+                            <p>Would you like to invest 10 ZooDollars to start the safari immediately?</p>
+                        </div>
+                        <div class="safari_title">
+                            <h2>Gas Cans:</h2>
+                        </div>
+                        <div class="safari_gas1">
+                            <img src="safari/gas.png">
+                            <div>
+                                <p>The amount of movement possible on a Safari trip depends on the number of gas cans a player has. Players start out getting 5 cans per trip, but as they level up the number increases to 7 and finally 9 gas cans. Additional gas cans may be purchased during a Safari for 1 ZD. Occasionally, a Safari Card will reward an extra can of gas.</p>
+                                <p>When all gas cans are consumed, and the player elects not to purchase any additional gas cans, the Safari ends. If the prize animal is discovered, regardless of how many gas cans remain, the Safari ends and the excess gas cans expire.</p>
+                            </div>
+                        </div>
+                        <div class="safari_gas2">
+                            <img src="safari/safari_game3.png">
+                            <p><u>Translation:</u></p>
+                            <p>Every day you receive a certain amount of gasoline gallons.</p>
+                            <p>If you want, you can buy more with zoo-dollars.</p>
+                            <img src="safari/safari_gas.png">
+                            <p><u>Translation:</u></p>
+                            <p>To conquer this area you would need 3 tanks of gas, but you only have <br>1 tank of gas. Would you like to buy the necessary gas now for some Zoo Dollars?</p>
+                        </div>
+                        
+                        <div class="safari_title">
+                            <h2>Jokers:</h2>
+                        </div>
+                        <div>
+                            <p>Before beginning a Safari, players are given the option of purchasing "joker" cards. There are two types: card reader jokers and navigation jokers. Players can purchase one of each type. Jokers may be used at any time during the safari. Once the safari ends, unused jokers expire.</p>
+                            <div class="safari_joker">
+                                <div>
+                                    <img src="safari/l1.png">
+                                    <p>Every once in a while, you just need some help. Get the ape to read your safari cards and turn one over for you. Give it a go and let him read your cards!</p>
+                                </div>
+                                <div>
+                                    <img src="safari/l3.png">
+                                    <p>Want to turn over a certain card to finish the safari quicker? Then just ask Pathfinder Zooey. She'll turn over the card you want, so you can get closer to your final destination. Good luck!</p>
+                                </div>
+                            </div>
+                            <div class="safari_joker">
+                                <div>
+                                    <img src="safari/l2.png">
+                                    <p>	Need some help? Then use the compass joker. It'll mark a card on the screen. You'll either find an animal or a trap. Check it out now - and see what the compass joker is all about!</p>
+                                </div>
+                                <div>
+                                    <img src="safari/l4.png">
+                                    <p>Not making much progress? Then use the quick navi! It'll mark three cards under which you might just find an animal ... or a trap. Test your luck. What will it be? Animal or trap?</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="safari_title">
+                            <h2>Safari Cards:</h2>
+                        </div>
+                        <div class="safari_cards1">
+                            <img src="safari/safari_info5.jpg">
+                            <p>The safari game is essentially a grid of face-down cards which players navigate through. Every card traveled to is turned over to reveal a trap, a prize, or nothing at all. One card in the lot holds a prize animal. Small regions offer a 3x3 grid of cards, medium regions offer a 4x4 grid, and large regions offer a 5x5 grid. The player must choose one card in the bottom row to begin, and may then choose any adjacent card, including cards already visited. Diagonal movement is not allowed. Players are given a limited number of turns to uncover the single card in the lot which holds an animal prize.</p>
+                        </div>
+                        <div class="safari_cards2">
+                            <h3>Cards:</h3>
+                            <div class="cards">
+                                <div>
+                                    <img src="safari/p1.png">
+                                    <p> The Safari Car appears on the card a player is currently on.</p>
+                                </div>
+                            </div>
+                            <h3>Terrain</h3>
+                            <div class="cards">
+                                <div>
+                                    <img src="safari/p2.png">
+                                    <p>Regular Cards have no markings and cost 1 gas can to travel across.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/p3.png">
+                                    <p>Rough Terrain Cards show an arrow and cost 3 gas cans to travel across.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/p4.png">
+                                    <p>Dead End Cards show an X and cannot be traveled across.</p>
+                                </div>
+                            </div>
+                            <h3>Hits</h3>
+                            <div class="cards">
+                                <div>
+                                    <img src="safari/p5.png">
+                                    <p>Question Marks appear on cards with a flat tire or the prize animal after using navigation jokers.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/p6.png">
+                                    <p>Animal Tracks show in which direction the prize animal's card is.</p>
+                                </div>
+                            </div>
+                            <h3>Rewards & Traps</h3>
+                            <div class="cards">
+                                <div>
+                                    <img src="safari/p8.png">
+                                    <p>Flat Tires consume 1 can of gas.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/p7.png">
+                                    <p>Treasure Chests appear when a player has uncovered a reward.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/p9.png">
+                                    <p>The Golden Rhino Trophy is shown on the card with the prize animal.</p>
+                                </div>
+                            </div>
+                            <div class="safari_rewards">
+                                <div>
+                                    <img src="safari/safari_info7.jpg">
+                                    <p><u>Translation:</u><br><br>Oh dear, you’ve run into an obstacle. How annoying, now 1 gas canister is gone.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/safari_info8.jpg">
+                                    <p><u>Translation:</u><br><br>Great! You've found one large tree. Quick, keep searching, there are still plenty of treasures to find.</p>
+                                </div>
+                                <div>
+                                    <img src="safari/safari_info6.jpg">
+                                    <p><u>Translation:</u><br><br>Hooray! Congratulations, you've found a hippopotamus! Off to the zoo, it's already waiting in your inventory. With that, the safari is successfully completed.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    
+                    </div>
+                    
+
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <script>
+
+    </script>
+</body>
+</html>

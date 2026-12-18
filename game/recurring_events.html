@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recurring Events</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_game.css">
+</head>
+<style>
+    .rec_events_table {
+        width: 70%;
+        margin: 40px auto;
+
+        background-image: url(recurring_events/cir.png);
+        background-repeat: no-repeat;
+        background-position: right bottom;
+        background-size: 140px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        row-gap: 30px;
+    }
+
+    .rec_events {
+        height: 170px;
+        width: 440px;
+        background-size: 140px;
+        background-color: #5e3402;
+        border-radius: 10px;
+        border: 5px solid white;
+        padding: 0 20px;
+
+        display: inline-flex;
+        column-gap: 20px;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .rec_events a {
+        display: inline;
+    }
+
+    .rec_events img {
+        display: block;
+        max-width:200px;
+        max-height:150px;
+        width: auto;
+        height: auto;
+    }
+
+    .rec_events p {
+        color: white;
+        font-size: 35px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .rec_events:hover {
+        transform: scale(1.1);
+    }
+
+    .other_events {
+        margin-left: 150px;
+
+    }
+
+    .other_events {
+        margin-left: 150px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        column-gap: 60px;
+    }
+
+    .other_events div {
+        width: 300px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        column-gap: 20px;
+        margin-bottom: 20px;
+        border-radius: 20px;
+    }
+
+    .other_events div img {
+        width: 110px;
+        height: 110px;
+        border: 2px solid black;
+        border-radius: 20px;
+    }
+
+    .other_events div p,
+    .other_events div a {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+</style>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title" id="title2">
+                        <p>Recurring Events</p>
+                    </div>
+                    <div id="rec_events_anchor"></div>
+                    <div class="rec_events_table">
+                        <a href="recurring_events/traveling_circus.html">
+                            <div class="rec_events">
+                                <img src="recurring_events/circus.png">
+                                <p>Traveling Circus</p>
+                            </div>
+                        </a>
+                        <a href="recurring_events/critter_cruise.html">
+                            <div class="rec_events">
+                                <img src="recurring_events/critter.png">
+                                <p>Critter Cruiser</p>
+                            </div>
+                        </a>
+                        <a href="recurring_events/animal_exchange.html">
+                            <div class="rec_events">
+                                <img src="recurring_events/exchange.png">
+                                <p>Animal Exchange</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="title" id="title1">
+                        <p>Others:</p>
+                    </div>
+                    <div class="other_events">
+                        <div>
+                            <img src="../extras/img/new1.jpg">
+                            <p>Twins Events</p>
+                        </div>
+                        <div>
+                            <img src="../extras/img/new17.jpg">
+                            <p>Double XP Days</p>
+                        </div>
+                    </div>
+                    <div class="other_events">
+                        <div>
+                            <img src="../extras/img/new11.jpg">
+                            <a href="recurring_events/bonuscode.html">Bonuscode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <script>
+
+    </script>
+</body>
+</html>
