@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design - Oktoberfest</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_events_board.css">
+</head>
+<style>
+    .content {
+        background-image: url("img/back_flower.jpg");
+    }
+</style>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="event_board">
+                        <div class="left">
+                            <div class="left_board" id="main_img">
+                                <p><ins>Main Page</ins></p>
+                                <img src="img/main_oktoberfest.jpg">
+                            </div>
+                            <div class="left_board" id="back_img">
+                                <p><ins>Background</ins></p>
+                                <i>(No Image)</i>
+                            </div>
+                        </div>
+                        <div class="right">
+                           <div class="right_title">
+                                <h2>Oktoberfest</h2>
+                           </div>
+                           <div class="right_content">
+                                
+                           </div>
+                        </div>
+                    </div>
+                    <div class="arrows">
+                        <div class="back_arrow">
+                            <a href="../events.html#anchor_design"><img src="../back_arrow.png"></a>
+                            <p>Events</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <div id="zoom" class="zoom">
+        <img src="img/main_oktoberfest.jpg">
+    </div>
+    <div id="zoom2" class="zoom">
+        <img src="img/background_oktoberfest.png">
+    </div>
+      
+<script>
+    const main_img = document.getElementById("main_img");
+    const back_img = document.getElementById("back_img");
+    const zoom = document.getElementById("zoom");
+    const zoom2 = document.getElementById("zoom2");
+      
+    main_img.onclick = () => {
+        zoom.style.display = "flex";
+    };
+
+    back_img.onclick = () => {
+        zoom2.style.display = "flex";
+    };
+      
+    zoom.onclick = () => {
+        zoom.style.display = "none";
+    };
+    zoom2.onclick = () => {
+        zoom2.style.display = "none";
+    };
+</script>
+      
+</body>
+</html>

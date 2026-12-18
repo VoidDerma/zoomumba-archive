@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design - Easter Event</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_events_board.css">
+</head>
+<style>
+    .content {
+        background-image: url("img/back_original.jpg");
+    }
+</style>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="event_board">
+                        <div class="left">
+                            <div class="left_board" id="main_img">
+                                <p><ins>Main Page</ins></p>
+                                <img src="img/main_original.jpg">
+                            </div>
+                            <div class="left_board" id="back_img">
+                                <p><ins>Background</ins></p>
+                                <img src="img/background_original.png">
+                                <i>(Edited)</i>
+                            </div>
+                        </div>
+                        <div class="right">
+                           <div class="right_title">
+                                <h2>Easter</h2>
+                           </div>
+                           <div class="right_content">
+                                <p>Easter Music:</p>
+                                <img src="music.png" width="50px">
+                                 <audio controls loop>
+                                    <source src="music/Easter.mp3" type="audio/mpeg">
+                                     Your browser does not support the audio element.
+                                </audio>
+                                <p>Sources:</p>
+                                <a href="https://web.archive.org/web/20150405051610/http://zoomumba.bigpoint.com/">Main Page</a>
+                                <br>
+                                <a href="https://www.youtube.com/watch?v=tVmtOMaSjJU">Background</a>
+                                <br>
+                                <a href="https://www.youtube.com/watch?v=IS14s2cHG5o">Music</a>
+                           </div>
+                        </div>
+                    </div>
+                    <div class="arrows">
+                        <div class="back_arrow">
+                            <a href="../events.html#anchor_design"><img src="../back_arrow.png"></a>
+                            <p>Events</p>
+                        </div>
+                        <div class="for_arrow">
+                            <p>More about Easter</p>
+                            <a href="easter.html"><img src="../for_arrow.png"></a> 
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <div id="zoom" class="zoom">
+        <img src="img/main_original.jpg">
+    </div>
+    <div id="zoom2" class="zoom">
+        <img src="img/background_original.png">
+    </div>
+      
+<script>
+    const main_img = document.getElementById("main_img");
+    const back_img = document.getElementById("back_img");
+    const zoom = document.getElementById("zoom");
+    const zoom2 = document.getElementById("zoom2");
+      
+    main_img.onclick = () => {
+        zoom.style.display = "flex";
+    };
+
+    back_img.onclick = () => {
+        zoom2.style.display = "flex";
+    };
+      
+    zoom.onclick = () => {
+        zoom.style.display = "none";
+    };
+    zoom2.onclick = () => {
+        zoom2.style.display = "none";
+    };
+</script>
+      
+</body>
+</html>
