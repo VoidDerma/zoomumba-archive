@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garbage Cans</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_database.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title" id="title2">
+                        <p>Garbage Cans</p>
+                    </div>
+                    <div class="database_div">
+                        <table id="cans_list" class="database_table">
+                            <thead>
+                                <tr>
+                                    <th>img</th>
+                                    <th>german</th>
+                                    <th>english</th>
+                                    <th>level</th>
+                                    <th>category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="cans/cans001.png"></td>
+                                    <td>Mülleimer</td>
+                                    <td>Garbage Can</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans002.png"></td>
+                                    <td>Wal-Mülleimer</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans003.png"></td>
+                                    <td>Geister-Mülleimer</td>
+                                    <td>Ghost Garbage Can</td>
+                                    <td>1</td>
+                                    <td>Halloween</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans004.png"></td>
+                                    <td>Monster-Mülleimer</td>
+                                    <td>Monster Garbage Can</td>
+                                    <td>1</td>
+                                    <td>Halloween</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans005.png"></td>
+                                    <td>Mumien-Mülleimer</td>
+                                    <td>Mummy Garbage Can</td>
+                                    <td>1</td>
+                                    <td>Halloween</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans006.png"></td>
+                                    <td>Vampir-Mülleimer</td>
+                                    <td>Vampire Garbage Can</td>
+                                    <td>1</td>
+                                    <td>Halloween</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="cans/cans007.png"></td>
+                                    <td>Geburtstags-Mülleimer</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday</td>
+                                </tr>      
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+    <script>
+        $(document).ready(function(){
+          $('#cans_list').DataTable({
+            paging: false,
+            columnDefs: [
+            { targets: [0], orderable: false }
+            ]
+          });
+        });
+        </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+.databases {
+    margin: 20px 70px;
+    background-image: url(img/database_background.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 160px;
+}
+
+.databases img {
+    height: 100px;
+    margin-right: 10px;
+}
+
+.databases a {
+    width: 300px;
+    background-color: #5e3402;
+    margin: 15px;
+    
+    border: 3px solid white;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.databases p {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.databases a:hover {
+    background-color: #70b558;
+}
+
+.databases a:hover p {
+    color: #5e3402;
+}
+
+.database_div {
+    width: 80%;
+    min-height: 500px;
+    margin: 10px auto;
+}
+
+table.dataTable thead th.sorting_disabled::before,
+table.dataTable thead th.sorting_disabled::after {
+display: none !important;
+}
+
+.database_table img {
+    width: 150px;
+}
+
+.database_table thead {
+    background-color: #5e3402;
+    color: white;
+}
+
+.database_table tbody .odd{
+    background-color: rgba(255,255,255,0.5);
+}
+
+.database_table tbody .even{
+    background-color: rgba(255,255,255,0.3);
+}
+
+table.dataTable th:first-child,
+table.dataTable td:first-child {
+    width: 160px;
+    max-width: 160px;
+}
+
+.dataTables_filter input {
+    background-color: white !important;
+    margin-bottom: 20px;
+}
+
+.database_table img.money {
+    height: 20px;
+    width: 20px;
+}

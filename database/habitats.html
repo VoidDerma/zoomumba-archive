@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitats</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_database.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title" id="title1">
+                        <p>Habitats</p>
+                    </div>
+                    <div class="database_div">
+                        <table id="habitats_list" class="database_table">
+                            <thead>
+                                <tr>
+                                    <th>img</th>
+                                    <th>german</th>
+                                    <th>english</th>
+                                    <th>level</th>
+                                    <th>category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="habitats/habitat001.png"></td>
+                                    <td>Wiese</td>
+                                    <td>Meadow</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat002.png"></td>
+                                    <td>Schnee</td>
+                                    <td>Snow</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat003.png"></td>
+                                    <td>Wasser</td>
+                                    <td>Water</td>
+                                    <td>2</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat004.png"></td>
+                                    <td>Wüste</td>
+                                    <td>Desert</td>
+                                    <td>3</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat005.png"></td>
+                                    <td>Eis</td>
+                                    <td>Ice</td>
+                                    <td>6</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat006.png"></td>
+                                    <td>Ödland</td>
+                                    <td>Wasteland</td>
+                                    <td>7</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat007.png"></td>
+                                    <td>Savanne</td>
+                                    <td>Savanna</td>
+                                    <td>8</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat008.png"></td>
+                                    <td>Felsen</td>
+                                    <td>Cliffs</td>
+                                    <td>12</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat009.png"></td>
+                                    <td>Tundra</td>
+                                    <td>Tundra</td>
+                                    <td>15</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat010.png"></td>
+                                    <td>Wald</td>
+                                    <td>Forest</td>
+                                    <td>18</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat011.png"></td>
+                                    <td>Alpen</td>
+                                    <td>Alps</td>
+                                    <td>25</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat012.png"></td>
+                                    <td>Liebesgrüße aus Russland</td>
+                                    <td>?</td>
+                                    <td>32</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat013.png"></td>
+                                    <td>Höhlen</td>
+                                    <td>?</td>
+                                    <td>34</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat014.png"></td>
+                                    <td>Küstengehege</td>
+                                    <td>?</td>
+                                    <td>45</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat015.png"></td>
+                                    <td>Schlaraffia</td>
+                                    <td>Candyland</td>
+                                    <td>53</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat016.png"></td>
+                                    <td>Schlaraffenland</td>
+                                    <td>Paradise</td>
+                                    <td>54</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat017.png"></td>
+                                    <td>Magisches Pilzgehege</td>
+                                    <td>?</td>
+                                    <td>66</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat018.png"></td>
+                                    <td>Schrebergarten</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat019.png"></td>
+                                    <td>Terrarium</td>
+                                    <td>Terrarium</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat020.png"></td>
+                                    <td>Sumpf</td>
+                                    <td>Swamp</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat021.png"></td>
+                                    <td>Urwald</td>
+                                    <td>Jungle</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat022.png"></td>
+                                    <td>Bambus</td>
+                                    <td>Bamboo Grove</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat023.png"></td>
+                                    <td>Kleines Expeditionsbecken</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat024.png"></td>
+                                    <td>Kleines Wasserbecken</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat025.png"></td>
+                                    <td>Kleine Piratenbucht</td>
+                                    <td>?</td>
+                                    <td>20</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat026.png"></td>
+                                    <td>Kleine Eisscholle</td>
+                                    <td>?</td>
+                                    <td>24</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat027.png"></td>
+                                    <td>Mittleres Wasserbecken</td>
+                                    <td>?</td>
+                                    <td>30</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat028.png"></td>
+                                    <td>Mittlere Piratenbucht</td>
+                                    <td>?</td>
+                                    <td>34</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat029.png"></td>
+                                    <td>Mittlere Eisscholle</td>
+                                    <td>?</td>
+                                    <td>40</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat030.png"></td>
+                                    <td>Kleines Korallenriff</td>
+                                    <td>?</td>
+                                    <td>45</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat031.png"></td>
+                                    <td>Großes Wasserbecken</td>
+                                    <td>?</td>
+                                    <td>50</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat032.png"></td>
+                                    <td>Mittleres Korallenriff</td>
+                                    <td>?</td>
+                                    <td>55</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat033.png"></td>
+                                    <td>Kleine Karibikinsel</td>
+                                    <td>?</td>
+                                    <td>57</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat034.png"></td>
+                                    <td>Großes Piratenschiff</td>
+                                    <td>?</td>
+                                    <td>60</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat035.png"></td>
+                                    <td>Großes Korallenriff</td>
+                                    <td>?</td>
+                                    <td>65</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat036.png"></td>
+                                    <td>Mittlere Karibikinsel</td>
+                                    <td>?</td>
+                                    <td>67</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat037.png"></td>
+                                    <td>Große Eisscholle</td>
+                                    <td>?</td>
+                                    <td>70</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat038.png"></td>
+                                    <td>Große Karibikinsel</td>
+                                    <td>?</td>
+                                    <td>75</td>
+                                    <td>Workshop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat039.png"></td>
+                                    <td>Halloween</td>
+                                    <td>Halloween</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat040.png"></td>
+                                    <td>Weihnachten</td>
+                                    <td>Christmas</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat041.png"></td>
+                                    <td>Romantik</td>
+                                    <td>Romantic </td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat042.png"></td>
+                                    <td>Oster-Gehege</td>
+                                    <td>Easter habitat</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat043.png"></td>
+                                    <td>Geburtstagsgehege</td>
+                                    <td>Birthday habitat</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat044.png"></td>
+                                    <td>Krypta</td>
+                                    <td>Crypt</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat045.png"></td>
+                                    <td>Winterwunder</td>
+                                    <td>Winter Wonders</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat046.png"></td>
+                                    <td>Märchengehege</td>
+                                    <td>Fairy Tale</td>
+                                    <td>1</td>
+                                    <td>Frog Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat047.png"></td>
+                                    <td>Outback-Gehege</td>
+                                    <td>Outback</td>
+                                    <td>1</td>
+                                    <td>Australian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat048.png"></td>
+                                    <td>Dschungel-Ruine</td>
+                                    <td>Jungle Ruin</td>
+                                    <td>1</td>
+                                    <td>Indian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat049.png"></td>
+                                    <td>Bonsai-Gehege</td>
+                                    <td>Bonsai</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat050.png"></td>
+                                    <td>Party-Gehege</td>
+                                    <td>Party</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat051.png"></td>
+                                    <td>Oktoberfest-Wiesn</td>
+                                    <td>Oktoberfest </td>
+                                    <td>1</td>
+                                    <td>Oktoberfest Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat052.png"></td>
+                                    <td>Vulkan-Gehege</td>
+                                    <td>Volcano</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat053.png"></td>
+                                    <td>Winterzauber</td>
+                                    <td>Winter Magic </td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat054.png"></td>
+                                    <td>Liebesglück</td>
+                                    <td>Lucky Love</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat055.png"></td>
+                                    <td>Liebeszauber</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat056.png"></td>
+                                    <td>Osterwiese</td>
+                                    <td>Easter Meadow</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat057.png"></td>
+                                    <td>Fjord</td>
+                                    <td>Fjord</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat058.png"></td>
+                                    <td>Weinberg</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>French Word Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat059.png"></td>
+                                    <td>Geburtstagsfeier-Gehege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat060.png"></td>
+                                    <td>Puszta-Gehege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Hungarian Word Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat061.png"></td>
+                                    <td>Das kleine Horror-Gehege</td>
+                                    <td>The Little Horror</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat062.png"></td>
+                                    <td>Country-Landhaus-Gehege</td>
+                                    <td>Country Cottage</td>
+                                    <td>1</td>
+                                    <td>USA World Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat063.png"></td>
+                                    <td>Schöne Bescherung</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat064.png"></td>
+                                    <td>1001 Nacht</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Egyptian Word Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat065.png"></td>
+                                    <td>Wellness-Oase</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat066.png"></td>
+                                    <td>Frühlingsgehege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat067.png"></td>
+                                    <td>Amazonas-Regenwald</td>
+                                    <td>Amazon Rainforest</td>
+                                    <td>1</td>
+                                    <td>Brazilian World Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat068.png"></td>
+                                    <td>Vorstadt-Gehege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Brazilian World Tour Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat069.png"></td>
+                                    <td>Picknick-Wiese</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat070.png"></td>
+                                    <td>Geisterstunde</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat071.png"></td>
+                                    <td>Schneelandschaft</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat072.png"></td>
+                                    <td>Hawaiigehege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat073.png"></td>
+                                    <td>Karlu Karlu</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat074.png"></td>
+                                    <td>Gruselweide</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat075.png"></td>
+                                    <td>Bruchlandung</td>
+                                    <td>Crash Landing</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat076.png"></td>
+                                    <td>Herzsprung</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat077.png"></td>
+                                    <td>Ostergarten</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat078.png"></td>
+                                    <td>Kleine Tiki-Bucht</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat079.png"></td>
+                                    <td>Mittlere Tiki-Bucht</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat080.png"></td>
+                                    <td>Große Tikibucht</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat081.png"></td>
+                                    <td>Miniatureisenbahn</td>
+                                    <td>Miniature Railway</td>
+                                    <td>1</td>
+                                    <td>Monkey Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat082.png"></td>
+                                    <td>Spinnenhöhle</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat083.png"></td>
+                                    <td>Romantisches Becken</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat084.png"></td>
+                                    <td>Tempelruine</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat085.png"></td>
+                                    <td>Frühlingsgarten</td>
+                                    <td>Spring Garden</td>
+                                    <td>1</td>
+                                    <td>Mount Plushmore Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat086.png"></td>
+                                    <td>Nordpol</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Winter</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="habitats/habitat087.png"></td>
+                                    <td>Elegantes Gehege</td>
+                                    <td>Elegant Habitat</td>
+                                    <td>1</td>
+                                    <td>Bonuscode - Valentine</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+
+    <script>
+        $(document).ready(function(){
+          $('#habitats_list').DataTable({
+            paging: false,
+            columnDefs: [
+            { targets: [0], orderable: false }
+            ]
+          });
+        });
+        </script>
+</body>
+</html>

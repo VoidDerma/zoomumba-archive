@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_database.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title" id="title1">
+                        <p>Animals</p>
+                    </div>
+                    <div class="database_div">
+                        <table id="animals_list" class="database_table">
+                            <thead>
+                                <tr>
+                                    <th>img</th>
+                                    <th>german</th>
+                                    <th>english</th>
+                                    <th>level</th>
+                                    <th>category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="animals/animals001.png"></td>
+                                    <td>Hellroter Ara</td>
+                                    <td>Scarlet Macaw</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals002.png"></td>
+                                    <td>Zebra</td>
+                                    <td>Zebra</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals003.png"></td>
+                                    <td>Flamingo</td>
+                                    <td>Flamingo</td>
+                                    <td>2</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals004.png"></td>
+                                    <td>Erdmännchen</td>
+                                    <td>Meerkat</td>
+                                    <td>3</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals005.png"></td>
+                                    <td>Opossum</td>
+                                    <td>Opossum</td>
+                                    <td>4</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals006.png"></td>
+                                    <td>Hase</td>
+                                    <td>Rabbit</td>
+                                    <td>4</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals007.png"></td>
+                                    <td>Biber</td>
+                                    <td>Beaver</td>
+                                    <td>5</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals008.png"></td>
+                                    <td>Pinguin</td>
+                                    <td>Penguin</td>
+                                    <td>5</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals009.png"></td>
+                                    <td>Gorilla</td>
+                                    <td>Gorilla</td>
+                                    <td>5</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals010.png"></td>
+                                    <td>Fledermaus</td>
+                                    <td>Bat</td>
+                                    <td>6</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals011.png"></td>
+                                    <td>Faultier</td>
+                                    <td>Sloth</td>
+                                    <td>7</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals012.png"></td>
+                                    <td>Känguru</td>
+                                    <td>Kangaroo</td>
+                                    <td>8</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals013.png"></td>
+                                    <td>Bison</td>
+                                    <td>Bison</td>
+                                    <td>9</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals014.png"></td>
+                                    <td>Riesenschildkröte</td>
+                                    <td>Giant Tortoise</td>
+                                    <td>10</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals015.png"></td>
+                                    <td>Nashorn</td>
+                                    <td>Rhino</td>
+                                    <td>11</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals016.png"></td>
+                                    <td>Schimpanse</td>
+                                    <td>Chimpanzee</td>
+                                    <td>12</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals017.png"></td>
+                                    <td>Lama</td>
+                                    <td>Llama</td>
+                                    <td>13</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals018.png"></td>
+                                    <td>Löwe</td>
+                                    <td>Lion</td>
+                                    <td>14</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals019.png"></td>
+                                    <td>Walross</td>
+                                    <td>Walrus</td>
+                                    <td>15</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals020.png"></td>
+                                    <td>Flusspferd</td>
+                                    <td>Hippo</td>
+                                    <td>16</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals021.png"></td>
+                                    <td>Giraffe</td>
+                                    <td>Giraffe</td>
+                                    <td>17</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals022.png"></td>
+                                    <td>Tiger</td>
+                                    <td>Tiger</td>
+                                    <td>18</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals023.png"></td>
+                                    <td>Waschbär</td>
+                                    <td>Racoon</td>
+                                    <td>18</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals024.png"></td>
+                                    <td>Elefant</td>
+                                    <td>Elephant</td>
+                                    <td>19</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals025.png"></td>
+                                    <td>Stachelschwein</td>
+                                    <td>Porcupine</td>
+                                    <td>19</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals026.png"></td>
+                                    <td>Wolf</td>
+                                    <td>Wolf</td>
+                                    <td>20</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals027.png"></td>
+                                    <td>Elch</td>
+                                    <td>Moose</td>
+                                    <td>20</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals028.png"></td>
+                                    <td>Rentier</td>
+                                    <td>Reindeer</td>
+                                    <td>21</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals029.png"></td>
+                                    <td>Weiße Taube</td>
+                                    <td>White Dove</td>
+                                    <td>22</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals030.png"></td>
+                                    <td>Eisbär</td>
+                                    <td>Polar Bear</td>
+                                    <td>23</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals031.png"></td>
+                                    <td>Pfau</td>
+                                    <td>Peacock</td>
+                                    <td>24</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals032.png"></td>
+                                    <td>Fuchs</td>
+                                    <td>Fox</td>
+                                    <td>25</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals033.png"></td>
+                                    <td>Strauß</td>
+                                    <td>Ostrich</td>
+                                    <td>26</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals034.png"></td>
+                                    <td>Ameisenbär</td>
+                                    <td>Anteater</td>
+                                    <td>27</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals035.png"></td>
+                                    <td>Seeadler</td>
+                                    <td>Bald Eagle</td>
+                                    <td>28</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals036.png"></td>
+                                    <td>Grizzly</td>
+                                    <td>Grizzly</td>
+                                    <td>29</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals037.png"></td>
+                                    <td>Gürteltier</td>
+                                    <td>Armadillo</td>
+                                    <td>30</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals038.png"></td>
+                                    <td>Chamäleon</td>
+                                    <td>Chameleon</td>
+                                    <td>31</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals039.png"></td>
+                                    <td>Wildschwein</td>
+                                    <td>Wild Boar</td>
+                                    <td>33</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals040.png"></td>
+                                    <td>Gleithörnchen</td>
+                                    <td>Flying Squirrel</td>
+                                    <td>34</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals041.png"></td>
+                                    <td>Tukan</td>
+                                    <td>Toucan</td>
+                                    <td>35</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals042.png"></td>
+                                    <td>Hilde</td>
+                                    <td>Cross-Eyed Opossum</td>
+                                    <td>37</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals043.png"></td>
+                                    <td>Alligator</td>
+                                    <td>Alligator</td>
+                                    <td>40</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals044.png"></td>
+                                    <td>Adler</td>
+                                    <td>Eagle</td>
+                                    <td>45</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals045.png"></td>
+                                    <td>Langschwanzkatze</td>
+                                    <td>Margay</td>
+                                    <td>51</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals046.png"></td>
+                                    <td>Kolibri</td>
+                                    <td>Hummingbird</td>
+                                    <td>55</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals047.png"></td>
+                                    <td>Schakal</td>
+                                    <td>Jackal</td>
+                                    <td>58</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals048.png"></td>
+                                    <td>Honigdachs</td>
+                                    <td>Honey Badger</td>
+                                    <td>62</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals049.png"></td>
+                                    <td>Otter</td>
+                                    <td>Otter</td>
+                                    <td>66</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals050.png"></td>
+                                    <td>Maulwurf</td>
+                                    <td>Mole</td>
+                                    <td>74</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals051.png"></td>
+                                    <td>Streifenhyäne</td>
+                                    <td>Striped Hyena</td>
+                                    <td>100</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals052.png"></td>
+                                    <td>Schmetterling</td>
+                                    <td>Butterfly</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals053.png"></td>
+                                    <td>Kiwi</td>
+                                    <td>Kiwi</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals054.png"></td>
+                                    <td>Büschelaffe</td>
+                                    <td>Marmoset</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals055.png"></td>
+                                    <td>Mammut</td>
+                                    <td>Mammoth</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals056.png"></td>
+                                    <td>Kamel</td>
+                                    <td>Camel</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals057.png"></td>
+                                    <td>Wüstenfuchs</td>
+                                    <td>Desert Fox</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals058.png"></td>
+                                    <td>Luchs</td>
+                                    <td>Lynx</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals059.png"></td>
+                                    <td>Stinktier</td>
+                                    <td>Skunk</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals060.png"></td>
+                                    <td>Kragenechse</td>
+                                    <td>Frilled-Neck Lizard</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals061.png"></td>
+                                    <td>Riesenskorpion</td>
+                                    <td>Giant Scorpion</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals062.png"></td>
+                                    <td>Weißer Tiger</td>
+                                    <td>White Tiger</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals063.png"></td>
+                                    <td>Koala</td>
+                                    <td>Koala</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals064.png"></td>
+                                    <td>Lemur</td>
+                                    <td>Lemur</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals065.png"></td>
+                                    <td>Krokodil</td>
+                                    <td>Crocodile</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals066.png"></td>
+                                    <td>Panda</td>
+                                    <td>Panda</td>
+                                    <td>1</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals067.png"></td>
+                                    <td>Clownfisch</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals068.png"></td>
+                                    <td>Seemöwe</td>
+                                    <td>Seagull</td>
+                                    <td>18</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals069.png"></td>
+                                    <td>Krabbe</td>
+                                    <td>?</td>
+                                    <td>20</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals070.png"></td>
+                                    <td>Quallen</td>
+                                    <td>?</td>
+                                    <td>22</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals071.png"></td>
+                                    <td>Blauer Marlin</td>
+                                    <td>Marlin</td>
+                                    <td>34</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals072.png"></td>
+                                    <td>Pelikan</td>
+                                    <td>?</td>
+                                    <td>44</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals073.png"></td>
+                                    <td>Riesenkalmar</td>
+                                    <td>?</td>
+                                    <td>62</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals074.png"></td>
+                                    <td>Robbe</td>
+                                    <td>Seal</td>
+                                    <td>24</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals075.png"></td>
+                                    <td>Blaufußtölpel</td>
+                                    <td>?</td>
+                                    <td>27</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals076.png"></td>
+                                    <td>Delfin</td>
+                                    <td>Dolphin</td>
+                                    <td>30</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals077.png"></td>
+                                    <td>Kugelfisch</td>
+                                    <td>?</td>
+                                    <td>39</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals078.png"></td>
+                                    <td>Pottwal</td>
+                                    <td>?</td>
+                                    <td>50</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals079.png"></td>
+                                    <td>Soldaten Ara</td>
+                                    <td>Military Macaw</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals080.png"></td>
+                                    <td>Blaulatz Ara</td>
+                                    <td>Blue-Throated Macaw</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals081.png"></td>
+                                    <td>Graupapagei</td>
+                                    <td>Gray Parrot</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals082.png"></td>
+                                    <td>Sonnensittich</td>
+                                    <td>Sun Parakeet</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals083.png"></td>
+                                    <td>Steppenzebra</td>
+                                    <td>Steppe Zebra</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals084.png"></td>
+                                    <td>Schwarzes Zebra</td>
+                                    <td>Black Zebra</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals085.png"></td>
+                                    <td>Grevyzebra</td>
+                                    <td>Grevy Zebra</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals086.png"></td>
+                                    <td>Kubaflamingo</td>
+                                    <td>Cuba Flamingo</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals087.png"></td>
+                                    <td>Zwergflamingo</td>
+                                    <td>Dwarf Flamingo</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals088.png"></td>
+                                    <td>James-Flamingo</td>
+                                    <td>James's Flamingo</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals089.png"></td>
+                                    <td>Andenflamingo</td>
+                                    <td>Andean Flamingo</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals090.png"></td>
+                                    <td>Angorakaninchen</td>
+                                    <td>Angora Rabbit</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals091.png"></td>
+                                    <td>Fuzzy Lop-Kaninchen</td>
+                                    <td>Fuzzy Lop-Eared Rabbit</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals092.png"></td>
+                                    <td>Löwenkopfkaninchen</td>
+                                    <td>Lionhead Rabbit</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals093.png"></td>
+                                    <td>Königspinguin</td>
+                                    <td>King Penguin</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals094.png"></td>
+                                    <td>Haubenpinguin</td>
+                                    <td>Royal Penguin</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals095.png"></td>
+                                    <td>Humboldt-Pinguin</td>
+                                    <td>Humboldt Penguin</td>
+                                    <td>5</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals096.png"></td>
+                                    <td>Rotes Känguru</td>
+                                    <td>Red Kangaroo</td>
+                                    <td>8</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals097.png"></td>
+                                    <td>Graues Känguru</td>
+                                    <td>Grey Kangaroo</td>
+                                    <td>8</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals098.png"></td>
+                                    <td>Schwarzes Wallaroo</td>
+                                    <td>Black Wallaroo</td>
+                                    <td>8</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals099.png"></td>
+                                    <td>Köhlerschildkröte</td>
+                                    <td>Red-Footed Tortoise</td>
+                                    <td>10</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals100.png"></td>
+                                    <td>Spornschildkröte</td>
+                                    <td>African Spurred Tortoise</td>
+                                    <td>10</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals101.png"></td>
+                                    <td>Goldene Albino-Schildkröte</td>
+                                    <td>Golden Albino Tortoise</td>
+                                    <td>10</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals102.png"></td>
+                                    <td>Panzer Nashorn</td>
+                                    <td>Indian Rhino</td>
+                                    <td>11</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals103.png"></td>
+                                    <td>Breitmaulnashorn</td>
+                                    <td>White Rhino</td>
+                                    <td>11</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals104.png"></td>
+                                    <td>Spitzmaulnashorn</td>
+                                    <td>Black Rhino</td>
+                                    <td>11</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals105.png"></td>
+                                    <td>Guanako</td>
+                                    <td>Guanaco</td>
+                                    <td>13</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals106.png"></td>
+                                    <td>Albino-Lama</td>
+                                    <td>Albino Llama</td>
+                                    <td>13</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals107.png"></td>
+                                    <td>Alpaka</td>
+                                    <td>Alpaca</td>
+                                    <td>13</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals108.png"></td>
+                                    <td>Berberlöwe</td>
+                                    <td>Atlas Lion</td>
+                                    <td>14</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals109.png"></td>
+                                    <td>Weißer Löwe</td>
+                                    <td>White Lion</td>
+                                    <td>14</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals110.png"></td>
+                                    <td>Pinkes Flusspferd</td>
+                                    <td>Pink Hippo</td>
+                                    <td>16</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals111.png"></td>
+                                    <td>Zwerg Flusspferd</td>
+                                    <td>Dwarf Hippo</td>
+                                    <td>16</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals112.png"></td>
+                                    <td>Netzgiraffe</td>
+                                    <td>Somali Giraffe</td>
+                                    <td>17</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals113.png"></td>
+                                    <td>Massai-Giraffe</td>
+                                    <td>Maasai Giraffe</td>
+                                    <td>17</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals114.png"></td>
+                                    <td>Polarwolf</td>
+                                    <td>Polar Wolf</td>
+                                    <td>20</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals115.png"></td>
+                                    <td>Timberwolf</td>
+                                    <td>Timber Wolf</td>
+                                    <td>20</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals116.png"></td>
+                                    <td>Indischer Wolf</td>
+                                    <td>Indian Wolf</td>
+                                    <td>20</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals117.png"></td>
+                                    <td>Fliegendes Rentier</td>
+                                    <td>Flying Reindeer</td>
+                                    <td>21</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals118.png"></td>
+                                    <td>Santas Rudolf</td>
+                                    <td>Santa's Rudolf</td>
+                                    <td>21</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals119.png"></td>
+                                    <td>Weißer Pfau</td>
+                                    <td>White Peacock</td>
+                                    <td>24</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals120.png"></td>
+                                    <td>Kongopfau</td>
+                                    <td>Congo Peacock</td>
+                                    <td>24</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals121.png"></td>
+                                    <td>Goldener Pfau</td>
+                                    <td>Golden Peacock</td>
+                                    <td>24</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals122.png"></td>
+                                    <td>Südlicher Tamandua</td>
+                                    <td>Southern Tamandua</td>
+                                    <td>27</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals123.png"></td>
+                                    <td>Nördlicher Tamandua</td>
+                                    <td>Northern Tamandua</td>
+                                    <td>27</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals124.png"></td>
+                                    <td>Zwergameisenbär</td>
+                                    <td>Pygmy Anteater</td>
+                                    <td>27</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals125.png"></td>
+                                    <td>Weißbrusttukan</td>
+                                    <td>White-Throated Toucan</td>
+                                    <td>35</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals126.png"></td>
+                                    <td>Bunttukan</td>
+                                    <td>Keel-Billed Toucan</td>
+                                    <td>35</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals127.png"></td>
+                                    <td>Dottertukan</td>
+                                    <td>Ariel Toucan</td>
+                                    <td>35</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals128.png"></td>
+                                    <td>Australien-Krokodil</td>
+                                    <td>Australian Crocodile</td>
+                                    <td>40</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals129.png"></td>
+                                    <td>Weißer Alligator</td>
+                                    <td>White Alligator</td>
+                                    <td>40</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals130.png"></td>
+                                    <td>Mississippi-Alligator</td>
+                                    <td>Mississippi Alligator</td>
+                                    <td>40</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals131.png"></td>
+                                    <td>Zaunadler</td>
+                                    <td>Crowned Solitary Eagle</td>
+                                    <td>45</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals132.png"></td>
+                                    <td>Harpyie</td>
+                                    <td>Harpy Eagle</td>
+                                    <td>45</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals133.png"></td>
+                                    <td>Grünstirn-Brilliantkolibri</td>
+                                    <td>Green Crowned Brilliant</td>
+                                    <td>55</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals134.png"></td>
+                                    <td>Rotschopfelfe</td>
+                                    <td>Rufous Crested Coquette</td>
+                                    <td>55</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals135.png"></td>
+                                    <td>Wundersylphe</td>
+                                    <td>Marvellous Spatuletail</td>
+                                    <td>55</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals136.png"></td>
+                                    <td>Schwarzschwanz-Seidenäffchen</td>
+                                    <td>Black-Tailed Marmoset</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals137.png"></td>
+                                    <td>Weißschulter-Seidenäffchen</td>
+                                    <td>Santarem Marmoset</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals138.png"></td>
+                                    <td>Sahara-Skorpion</td>
+                                    <td>Sahara Scorpion</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals139.png"></td>
+                                    <td>Rotscheren-Riesenskorpion</td>
+                                    <td>Giant Red Claw Scorpion</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals140.png"></td>
+                                    <td>Gelber Mittelmeerskorpion</td>
+                                    <td>Deathstalker</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals141.png"></td>
+                                    <td>Goulds Waran</td>
+                                    <td>Gould's Goanna</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals142.png"></td>
+                                    <td>Mertens-Wasserwaran</td>
+                                    <td>Merton's Water Monitor</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals143.png"></td>
+                                    <td>Riesenwaran</td>
+                                    <td>Perentie</td>
+                                    <td>1</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals144.png"></td>
+                                    <td>Erdmännchen Bill</td>
+                                    <td>Bill the Meerkat</td>
+                                    <td>7</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals145.png"></td>
+                                    <td>Java-Nashorn</td>
+                                    <td>Javan Rhino</td>
+                                    <td>8</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals146.png"></td>
+                                    <td>Hyäne</td>
+                                    <td>Hyena</td>
+                                    <td>12</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals147.png"></td>
+                                    <td>Asiatischer Elefant</td>
+                                    <td>Asian Elephant</td>
+                                    <td>13</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals148.png"></td>
+                                    <td>Schopfgibbon</td>
+                                    <td>Gibbon</td>
+                                    <td>13</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals149.png"></td>
+                                    <td>Impala-Antilope</td>
+                                    <td>Impala</td>
+                                    <td>20</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals150.png"></td>
+                                    <td>Oryx-Antilope</td>
+                                    <td>Oryx</td>
+                                    <td>20</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals151.png"></td>
+                                    <td>Weißer Elefant</td>
+                                    <td>White Elephant</td>
+                                    <td>21</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals152.png"></td>
+                                    <td>Klapperschlange</td>
+                                    <td>Rattlesnake</td>
+                                    <td>22</td>
+                                    <td>Safari</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals153.png"></td>
+                                    <td>Schwarzer Panther</td>
+                                    <td>Black Panther</td>
+                                    <td>1</td>
+                                    <td>Wheel of Fortune + Pack</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals154.png"></td>
+                                    <td>Nebelparder</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Wheel of Fortune</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals155.png"></td>
+                                    <td>Komodo-Waran</td>
+                                    <td>Komodo Dragon</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals156.png"></td>
+                                    <td>Tapir</td>
+                                    <td>Tapir</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals157.png"></td>
+                                    <td>Orang-Utan</td>
+                                    <td>Orangutan</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals158.png"></td>
+                                    <td>Goldenes Löwenäffchen</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals159.png"></td>
+                                    <td>Lori</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals160.png"></td>
+                                    <td>Kaninchennasenbeutler</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals161.png"></td>
+                                    <td>Wickelbär</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Critter Cruiser</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals162.png"></td>
+                                    <td>Okapi</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Animal Exchange</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals163.png"></td>
+                                    <td>Schnabeltier</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Animal Exchange</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals164.png"></td>
+                                    <td>Tarantel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Animal Exchange</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals165.png"></td>
+                                    <td>Schwan</td>
+                                    <td>Swan</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals166.png"></td>
+                                    <td>Roter Panda</td>
+                                    <td>Red Panda</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals167.png"></td>
+                                    <td>Esel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals168.png"></td>
+                                    <td>Erdferkel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals169.png"></td>
+                                    <td>Jaguar</td>
+                                    <td>?</td>
+                                    <td>35</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals170.png"></td>
+                                    <td>Grüner Leguan</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals171.png"></td>
+                                    <td>Mandrill</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals172.png"></td>
+                                    <td>Gnu</td>
+                                    <td>Gnu</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals173.png"></td>
+                                    <td>Falke</td>
+                                    <td>Falcon</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals174.png"></td>
+                                    <td>Mustang</td>
+                                    <td>Mustang</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals175.png"></td>
+                                    <td>Schottisches Hochlandrind</td>
+                                    <td>Highland Cattle</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals176.png"></td>
+                                    <td>Dodo</td>
+                                    <td>Dodo</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals177.png"></td>
+                                    <td>Schuppentier</td>
+                                    <td>Pangolin</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals178.png"></td>
+                                    <td>Quokka</td>
+                                    <td>Quokka</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals179.png"></td>
+                                    <td>Geier</td>
+                                    <td>Vulture</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals180.png"></td>
+                                    <td>Hoatzin</td>
+                                    <td>Hoatzin</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals181.png"></td>
+                                    <td>Manul</td>
+                                    <td>Manul</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals182.png"></td>
+                                    <td>Gepard</td>
+                                    <td>Cheetah</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals183.png"></td>
+                                    <td>Dikdik</td>
+                                    <td>Dik-Dik</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals184.png"></td>
+                                    <td>Brillenbär</td>
+                                    <td>Spectacled Bear</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals185.png"></td>
+                                    <td>Mähnenwolf</td>
+                                    <td>Maned wolf</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals186.png"></td>
+                                    <td>Helmkasuar</td>
+                                    <td>Cassowary</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals187.png"></td>
+                                    <td>Warzenschwein</td>
+                                    <td>Warthog</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals188.png"></td>
+                                    <td>Katzenfrett</td>
+                                    <td>Ring-Tailed Cat</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals189.png"></td>
+                                    <td>Gottesanbeterin</td>
+                                    <td>Mantis</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals190.png"></td>
+                                    <td>Bartaffe</td>
+                                    <td>Lion-tailed Macaque</td>
+                                    <td>3</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals191.png"></td>
+                                    <td>Austernfischer</td>
+                                    <td>Oystercatcher</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals192.png"></td>
+                                    <td>Yak</td>
+                                    <td>Yak</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals193.png"></td>
+                                    <td>Nasenbär</td>
+                                    <td>Coati</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals194.png"></td>
+                                    <td>Rüsselspringer</td>
+                                    <td>Jumping Shrew</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals195.png"></td>
+                                    <td>Möwe</td>
+                                    <td>Seagull</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals196.png"></td>
+                                    <td>Krabbe</td>
+                                    <td>Crab</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals197.png"></td>
+                                    <td>Robbe</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals198.png"></td>
+                                    <td>Frettchen</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals199.png"></td>
+                                    <td>Tüpfelbeutelmarder</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals200.png"></td>
+                                    <td>Kragenparadiesvogel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Traveling Circus</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals201.png"></td>
+                                    <td>Häschen Alice</td>
+                                    <td>The White Rabbit</td>
+                                    <td>1</td>
+                                    <td>Special</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals202.png"></td>
+                                    <td>Schneeleopard</td>
+                                    <td>Snow Leopard</td>
+                                    <td>1</td>
+                                    <td>Pack + 7Games Edition + Wheel of Fortune</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals203.png"></td>
+                                    <td>Ozelot</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Pack</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals204.png"></td>
+                                    <td>Orca</td>
+                                    <td>Orca</td>
+                                    <td>17</td>
+                                    <td>Pack + Mount Plushmore Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals205.png"></td>
+                                    <td>Blutsauger</td>
+                                    <td>Vampire Bat</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals206.png"></td>
+                                    <td>Rudolf</td>
+                                    <td>Santa's Rudolf</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals207.png"></td>
+                                    <td>Liebestaube</td>
+                                    <td>Turtle Dove</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals208.png"></td>
+                                    <td>Osterhase</td>
+                                    <td>Easter Bunny</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals209.png"></td>
+                                    <td>Bigfoot</td>
+                                    <td>Bigfoot</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals210.png"></td>
+                                    <td>Geister-Katze</td>
+                                    <td>Ghost Cat</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals211.png"></td>
+                                    <td>Schnee-Eule</td>
+                                    <td>Snow Owl</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals212.png"></td>
+                                    <td>Rothirsch</td>
+                                    <td>Elk</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals213.png"></td>
+                                    <td>Lamm</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals214.png"></td>
+                                    <td>Froschkönig</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Frog Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals215.png"></td>
+                                    <td>Tasmanischer Teufel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Australian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals216.png"></td>
+                                    <td>Kobra</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Indian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals217.png"></td>
+                                    <td>Pinguinus Adamicus</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals218.png"></td>
+                                    <td>Rabe</td>
+                                    <td>Raven</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals219.png"></td>
+                                    <td>Eichhörnchen</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals220.png"></td>
+                                    <td>Papageitaucher</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals221.png"></td>
+                                    <td>Polarfuchs</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals222.png"></td>
+                                    <td>Storch</td>
+                                    <td>?</td>
+                                    <td>37</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals223.png"></td>
+                                    <td>Emu</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals224.png"></td>
+                                    <td>Numbat</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals225.png"></td>
+                                    <td>Mufflon</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>French World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals226.png"></td>
+                                    <td>Bartagame</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals227.png"></td>
+                                    <td>Mangalica-Schwein</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Hungarian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals228.png"></td>
+                                    <td>Puli-Hund</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Hungarian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals229.png"></td>
+                                    <td>Fingertier</td>
+                                    <td>Aye Aye</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals230.png"></td>
+                                    <td>Werwolf</td>
+                                    <td>Werewolf</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals231.png"></td>
+                                    <td>Murmeltier</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>USA World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals232.png"></td>
+                                    <td>Truthahn</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>USA World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals233.png"></td>
+                                    <td>Husky</td>
+                                    <td>?</td>
+                                    <td>2</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals234.png"></td>
+                                    <td>Mauswiesel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals235.png"></td>
+                                    <td>Rüppellfuchs</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Egyptian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals236.png"></td>
+                                    <td>Sphynx-Katze</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Egyptian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals237.png"></td>
+                                    <td>Mops</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals238.png"></td>
+                                    <td>Scharlachsichler</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals239.png"></td>
+                                    <td>Nasenaffe</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals240.png"></td>
+                                    <td>Schwarznasen-Schaf</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals241.png"></td>
+                                    <td>Capybara</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Brazilian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals242.png"></td>
+                                    <td>Madagaskar-Taggecko</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Brazilian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals243.png"></td>
+                                    <td>Anakonda</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals244.png"></td>
+                                    <td>Nordbüscheleule</td>
+                                    <td>White Faced Owl</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals245.png"></td>
+                                    <td>Totenkopfäffchen</td>
+                                    <td>Squirrel Monkey</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals246.png"></td>
+                                    <td>Eisvogel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals247.png"></td>
+                                    <td>Kanadischer Luchs</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals248.png"></td>
+                                    <td>Pelikan</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals249.png"></td>
+                                    <td>Seidenhuhn</td>
+                                    <td>?</td>
+                                    <td>3</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals250.png"></td>
+                                    <td>Kormoran</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Asian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals251.png"></td>
+                                    <td>Smaragdlibelle</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Asian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals252.png"></td>
+                                    <td>Dingo</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals253.png"></td>
+                                    <td>Wombat</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Birthday Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals254.png"></td>
+                                    <td>Kaschmirziege</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals255.png"></td>
+                                    <td>Werflughund</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals256.png"></td>
+                                    <td>Korallenschlange</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals257.png"></td>
+                                    <td>Paradiesvogel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Christmas Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals258.png"></td>
+                                    <td>Moschusochse</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Community Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals259.png"></td>
+                                    <td>Zebramanguste</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals260.png"></td>
+                                    <td>Blaufußtölpel</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals261.png"></td>
+                                    <td>Seepferdchen</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals262.png"></td>
+                                    <td>Bonobo</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Monkey Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals263.png"></td>
+                                    <td>Kakadu</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>USA World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals264.png"></td>
+                                    <td>Großer Kudu</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Halloween Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals265.png"></td>
+                                    <td>Mantarochen</td>
+                                    <td>?</td>
+                                    <td>17</td>
+                                    <td>Valentine's Day Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals266.png"></td>
+                                    <td>Malaienbär</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Easter Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals267.png"></td>
+                                    <td>Dromedar</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Egyptian World Tour</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals268.png"></td>
+                                    <td>Eule</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Winter</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals269.png"></td>
+                                    <td>Kakapo</td>
+                                    <td>Kakapo</td>
+                                    <td>1</td>
+                                    <td>Monkey Event</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="animals/animals270.png"></td>
+                                    <td>Pfeilgiftfrosch</td>
+                                    <td>?</td>
+                                    <td>1</td>
+                                    <td>Bonuscode - Birthday</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+    <script>
+        $(document).ready(function(){
+          $('#animals_list').DataTable({
+            paging: false,
+            columnDefs: [
+            { targets: [0], orderable: false }
+            ]
+          });
+        });
+        </script>
+</body>
+</html>

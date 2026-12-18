@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistants</title>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style_database.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+</head>
+<body>
+    <div class="back">
+        <div class="logo">
+            <div class="menu">
+                <a href="../database.html">
+                    <button class="menu_button">Database</button>
+                </a>
+                <a href="../game.html">
+                    <button class="menu_button">Main Game</button>
+                </a>
+                <a href="../extras.html">
+                    <button class="menu_button">Extras</button>
+                </a>
+                <a href="../events.html">
+                    <button class="menu_button">Events</button>
+                </a>
+                <a href="../links.html">
+                    <button class="menu_button">Links</button>
+                </a>
+
+            </div>
+        </div>
+        <div class="main">
+            <div class="border_content">
+                <div class="content">
+                    <div class="title" id="title1">
+                        <p>Assistants</p>
+                    </div>
+                    <div class="database_div">
+                        <table id="assistants_list" class="database_table">
+                            <thead>
+                                <tr>
+                                    <th>img</th>
+                                    <th>german</th>
+                                    <th>english</th>
+                                    <th>category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="assistants/assistants001.png"></td>
+                                    <td>Futter-Jim</td>
+                                    <td>Jim</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants002.png"></td>
+                                    <td>Wasser-Rob</td>
+                                    <td>Doug</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants003.png"></td>
+                                    <td>Sauber-Billy</td>
+                                    <td>Sam</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants004.png"></td>
+                                    <td>Kuschel-Sonja</td>
+                                    <td>Zoey</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants005.png"></td>
+                                    <td>Müll-Toni</td>
+                                    <td>Gus</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants006.png"></td>
+                                    <td>Cash-Affchen</td>
+                                    <td>George</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants007.png"></td>
+                                    <td>Co-Zoo-Direktor</td>
+                                    <td>Dave</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants008.png"></td>
+                                    <td>Tierärztin Dr. Lynn</td>
+                                    <td>Dr. Lynn</td>
+                                    <td>Zoo Shop</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants009.png"></td>
+                                    <td>Harry</td>
+                                    <td>?</td>
+                                    <td>Ocean World</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants010.png"></td>
+                                    <td>Nicolas</td>
+                                    <td>?</td>
+                                    <td>Ocean World</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants011.png"></td>
+                                    <td>Finn</td>
+                                    <td>?</td>
+                                    <td>Ocean World</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants012.png"></td>
+                                    <td>Jenny</td>
+                                    <td>?</td>
+                                    <td>Ocean World</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants013.png"></td>
+                                    <td>Sina Sorgsam</td>
+                                    <td>Vera</td>
+                                    <td>Breeding Lab</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants014.png"></td>
+                                    <td>Tine</td>
+                                    <td>Gina</td>
+                                    <td>Animal Nursery</td>
+                                </tr>  
+                                <tr>
+                                    <td><img src="assistants/assistants015.png"></td>
+                                    <td>Osterhase</td>
+                                    <td>Easter Bunny</td>
+                                    <td>Easter</td>
+                                </tr>
+                                <tr>
+                                    <td><img src="assistants/assistants016.png"></td>
+                                    <td>Oster-Sonja</td>
+                                    <td>Emily</td>
+                                    <td>Easter</td>
+                                </tr>    
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </div>
+    <script>
+        $(document).ready(function(){
+          $('#assistants_list').DataTable({
+            paging: false,
+            columnDefs: [
+            { targets: [0], orderable: false }
+            ]
+          });
+        });
+        </script>
+</body>
+</html>
